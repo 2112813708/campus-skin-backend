@@ -1,0 +1,27 @@
+# build
+target/
+*.class
+*.jar
+*.war
+# IDE
+.idea/
+*.iml
+.vscode/
+# runtime
+logs/
+*.log
+upload/
+# env & secrets
+.env
+*.pem
+*.p12
+*.key
+*.cer
+*.crt
+# python
+__pycache__/
+*.pyc
+.venv/
+# os
+.DS_Store
+Thumbs.db
